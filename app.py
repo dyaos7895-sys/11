@@ -54,12 +54,12 @@ html_code = """\
 </style>\
 \
 <div class="main-container">\
-    <div class="section take" onclick="show('https://picsum.photos/800/600?sig=1', 'TAKE SECTION')">\
+    <div class="section take" onclick="show('https://www.marpple.com/kr/product/detail?bp_id=5046&srsltid=AfmBOoqOChkc7PqpX2KsssERr1bG0VAJEdyGyUl2XMkL_L-YtR7qAo8b', 'TAKE SECTION')">\
         <span class="deco">\{</span> TAKE <span class="deco">\}</span>\
     </div>\
     \
     <div class="middle-row">\
-        <div class="section your" onclick="show('https://picsum.photos/800/600?sig=2', 'YOUR SECTION')">\
+        <div class="section your" onclick="show('https://www.marpple.com/kr/product/detail?bp_id=5046&srsltid=AfmBOoqOChkc7PqpX2KsssERr1bG0VAJEdyGyUl2XMkL_L-YtR7qAo8b', 'YOUR SECTION')">\
             <span class="deco">\uc0\u12296 </span> YOUR <span class="deco">\u12297 </span>\
         </div>\
         <div class="section own" onclick="show('https://picsum.photos/800/600?sig=3', 'OWN SECTION')">\
